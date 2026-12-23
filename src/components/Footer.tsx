@@ -30,6 +30,14 @@ const links = {
     { label: "Aadhaar Card", href: "/documents/aadhaar" },
     { label: "Income Certificate", href: "/documents/income-certificate" },
   ],
+  "Jobs Guide": [
+    { label: "UPSC", href: "/jobs-guide?category=upsc" },
+    { label: "SSC", href: "/jobs-guide?category=ssc" },
+    { label: "Banking", href: "/jobs-guide?category=banking" },
+    { label: "Railways", href: "/jobs-guide?category=railways" },
+    { label: "Freshers", href: "/jobs-guide?category=freshers" },
+    { label: "Remote Jobs", href: "/jobs-guide?category=remote" },
+  ],
   "Company": [
     { label: "About", href: "/about" },
     { label: "Blog", href: "/blog" },

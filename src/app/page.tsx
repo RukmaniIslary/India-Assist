@@ -148,9 +148,9 @@ export default function HomePage() {
       <section className="py-12 bg-white border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
-            <div><p className="text-2xl font-bold text-gray-900">50+</p><p className="text-sm text-gray-500">Finance Tools</p></div>
-            <div><p className="text-2xl font-bold text-gray-900">200+</p><p className="text-sm text-gray-500">Scheme Guides</p></div>
-            <div><p className="text-2xl font-bold text-gray-900">36</p><p className="text-sm text-gray-500">State Pages</p></div>
+            <div><p className="text-2xl font-bold text-gray-900">16+</p><p className="text-sm text-gray-500">Finance Calculators</p></div>
+            <div><p className="text-2xl font-bold text-gray-900">12+</p><p className="text-sm text-gray-500">Scheme Guides</p></div>
+            <div><p className="text-2xl font-bold text-gray-900">8+</p><p className="text-sm text-gray-500">Scholarship Guides</p></div>
             <div><p className="text-2xl font-bold text-gray-900">100%</p><p className="text-sm text-gray-500">Free to Use</p></div>
           </div>
         </div>

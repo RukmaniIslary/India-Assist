@@ -28,6 +28,14 @@ const nav = [
   ]},
   { label: "Documents", href: "/documents" },
   { label: "Scholarships", href: "/scholarships" },
+  { label: "Jobs Guide", href: "/jobs-guide", sub: [
+    { label: "Government Jobs", href: "/jobs-guide?sector=government" },
+    { label: "UPSC", href: "/jobs-guide?category=upsc" },
+    { label: "SSC", href: "/jobs-guide?category=ssc" },
+    { label: "Banking", href: "/jobs-guide?category=banking" },
+    { label: "Private Sector", href: "/jobs-guide?sector=private" },
+    { label: "All Guides", href: "/jobs-guide" },
+  ]},
   { label: "States", href: "/states" },
 ];
 
