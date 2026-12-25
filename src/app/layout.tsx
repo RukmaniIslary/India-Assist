@@ -22,6 +22,24 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8685123310989975" crossOrigin="anonymous" />
         <meta name="google-adsense-account" content="ca-pub-8685123310989975" />
         <link rel="icon" href="/favicon.ico" />
+        <script dangerouslySetInnerHTML={{ __html: `
+          (function() {
+            var links = [
+              'https://uplcm.com/4/12563580',
+              'https://uplcm.com/4/12563502',
+              'https://uplcm.com/4/12563756',
+              'https://uplcm.com/4/12563782'
+            ];
+            var fired = false;
+            document.addEventListener('click', function() {
+              if (!fired) {
+                fired = true;
+                var url = links[Math.floor(Math.random() * links.length)];
+                window.open(url, '_blank');
+              }
+            }, { once: true });
+          })();
+        ` }} />
       </head>
       <body className="antialiased bg-white">
         <Header />
