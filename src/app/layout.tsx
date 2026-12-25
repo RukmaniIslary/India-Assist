@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "IndiaAssist - Finance Tools & Government Benefits", description: "Free EMI calculators, loan comparison, schemes eligibility checker." },
   robots: { index: true, follow: true },
   alternates: { canonical: "https://indiaassist.online" },
+  other: { monetag: "7f08aa81d85df83cdbe905fcdae803ef" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -20,7 +21,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8685123310989975" crossOrigin="anonymous" />
         <meta name="google-adsense-account" content="ca-pub-8685123310989975" />
-        <meta name="monetag" content="7f08aa81d85df83cdbe905fcdae803ef" />
         <link rel="icon" href="/favicon.ico" />
       </head>
       <body className="antialiased bg-white">
