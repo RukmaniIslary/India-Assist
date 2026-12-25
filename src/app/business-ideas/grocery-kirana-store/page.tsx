@@ -63,7 +63,7 @@ export default function KiranaStorePage() {
                 <tr><td className="py-3 px-4 text-gray-700">Initial stock (opening inventory)</td><td className="py-3 px-4">₹50,000 – ₹2,00,000</td></tr>
                 <tr><td className="py-3 px-4 text-gray-700">Weighing scale, billing machine, POS</td><td className="py-3 px-4">₹5,000 – ₹20,000</td></tr>
                 <tr><td className="py-3 px-4 text-gray-700">FSSAI State Licence</td><td className="py-3 px-4">₹2,000 – ₹5,000/year</td></tr>
-                <tr><td className="py-3 px-4 text-gray-700">GST registration (if turnover > ₹40L)</td><td className="py-3 px-4">Free (online)</td></tr>
+                <tr><td className="py-3 px-4 text-gray-700">GST registration (if turnover &gt; ₹40L)</td><td className="py-3 px-4">Free (online)</td></tr>
                 <tr><td className="py-3 px-4 text-gray-700">Trade licence from local municipality</td><td className="py-3 px-4">₹500 – ₹5,000/year</td></tr>
                 <tr className="bg-blue-50"><td className="py-3 px-4 font-bold text-gray-900">Total</td><td className="py-3 px-4 font-bold text-blue-700">₹1,07,500 – ₹4,30,000</td></tr>
               </tbody>
